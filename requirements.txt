@@ -1,0 +1,6 @@
+opencv-python
+psutil
+requests
+bson
+python-dotenv
+
